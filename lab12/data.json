@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Обработать свадебные снимки",
+    "category": "свадьба",
+    "amount": 120,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Свести портреты клиента",
+    "category": "портрет",
+    "amount": 35,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Разобрать архив с прогулки",
+    "category": "личное",
+    "amount": 60,
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Обработать репортаж с конференции",
+    "category": "события",
+    "amount": 200,
+    "completed": false
+  },
+  {
+    "id": 5,
+    "title": "Ретушь предметов для каталога",
+    "category": "предметная",
+    "amount": 18,
+    "completed": true
+  }
+]
